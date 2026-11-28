@@ -10,3 +10,4 @@ git push -u origin master
 git add
 git commit -m "new file"
 git push -u origin main
+Привіт Вчитилька
